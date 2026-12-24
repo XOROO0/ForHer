@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.html.local
+.env*
+/public/photos/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp3
+/src/personal.ts
+/For Kanmanii.html
